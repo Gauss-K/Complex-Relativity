@@ -2,6 +2,8 @@
 
 Complex Relativity is a developing research framework exploring the unification of gravity and matter through complex spacetime and a shared light cone.
 
+https://www.alphaxiv.org/@gauss-k
+
 ## Foundations
 
 CR starts from two physical postulates:
