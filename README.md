@@ -1,6 +1,6 @@
 # Complex Relativity (CR)
 
-[Gauss-K](https://www.alphaxiv.org/@gauss-k)
+Author: [Gauss-K](https://www.alphaxiv.org/@gauss-k)
 
 Complex Relativity is a developing research framework exploring the unification of gravity and matter through complex spacetime and a shared light cone.
 
