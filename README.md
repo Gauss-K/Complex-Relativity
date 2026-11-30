@@ -51,6 +51,10 @@ These documents will be revised and supplemented as the research develops.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24573581.svg)](https://zenodo.org/records/24573581)
 
+### The Fine-Structure Constant in Complex Relativity: A Geometric Boundary, Two Heavy Mass Laws and the Thomson Charge
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24669692.svg)](https://zenodo.org/records/24669692)
+
 ## Research Scope
 
 Current research examines classical gravitational dynamics, interacting response sectors parameterized by **C**, field-space curvature, scattering amplitudes, and quantum effective field theory.
