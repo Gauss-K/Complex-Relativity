@@ -57,6 +57,10 @@ These documents will be revised and supplemented as the research develops.
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24669692.svg)](https://zenodo.org/records/24669692)
 
+### Parity, Charge Thresholds and Chiral Response in Complex Relativity
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24707097.svg)](https://zenodo.org/records/24707097)
+
 ## Research Scope
 
 Current research examines classical gravitational dynamics, interacting response sectors parameterized by **C**, field-space curvature, scattering amplitudes, and quantum effective field theory.
